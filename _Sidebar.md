@@ -1,2 +1,2 @@
 ### Gerência de Configuração
-* [Documento de Glossário] 
+* [Documento de Glossário](https://github.com/Fabrica-de-Software/Academicci_II/wiki/Documento-de-Gloss%C3%A1rio) 

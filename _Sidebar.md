@@ -1,2 +1,2 @@
-# Gerência de Configuração
-* Documento de Glossário
+### Gerência de Configuração
+* [Documento de Glossário] 

@@ -5,11 +5,11 @@ Este documento tem o propósito de agrupar os termos empregados no desenvolvimen
 * [Artefato de Documento de Glossário OpenUP](http://www.hectordufau.com.br/openup/openup/workproducts/glossary_5D300778.html?nodeId=e2a368d8)
 
 ## 3. Termos
+### A
 |Termo | Signficado |
 |:-:|:-:|
-|**A**||
 |**Exemplo**|Definição|
-
+### B
 
 
 

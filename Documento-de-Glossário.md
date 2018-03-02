@@ -1,6 +1,5 @@
 ## 1. Objetivo 
-Esse documento de glossário tem o objetivo de promover um vocabulário de entendimento único entre todos os componentes da equipe de desenvolvimento do projeto, bem como os stakeholders dele.
-Serão listados aqui: **Termos**, **Siglas** e **Abreviações**.
+Este documento tem o propósito de agrupar os termos empregados no desenvolvimento do Projeto Academicci para proporcionar um entendimento compartilhado de quaisquer termos que não sejam comuns à equipe de desenvolvimento.Serão listados aqui: **Termos**, **Siglas** e **Abreviações**.
 
 ## 2. Referências
 * [Artefato de Documento de Glossário OpenUP](http://www.hectordufau.com.br/openup/openup/workproducts/glossary_5D300778.html?nodeId=e2a368d8)
@@ -8,6 +7,7 @@ Serão listados aqui: **Termos**, **Siglas** e **Abreviações**.
 ## 3. Termos
 |Termo | Signficado |
 |:-:|:-:|
+|**A**||
 |**Exemplo**|Definição|
 
 

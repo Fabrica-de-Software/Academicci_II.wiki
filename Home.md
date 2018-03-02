@@ -1,7 +1,7 @@
 [comment]: <![titulo_imagem](url_imagem)>
 
 # Bem Vindo à Wiki do Projeto Academicci
-Nesta seção estão localizadas artefatos de fácil acesso. Os quais podem ser acessados a partir da sidebar no lado direito.
+Nesta seção estão localizados artefatos de fácil acesso. Os quais podem ser acessados a partir da sidebar no lado direito.
 
 ### Informações sobre o projeto e a equipe 
 [README Projeto Academicci](https://github.com/Fabrica-de-Software/Academicci_II/blob/master/README.md "Clique para acessar")

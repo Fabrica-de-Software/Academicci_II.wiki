@@ -1,5 +1,3 @@
-# Projeto Academicci
-
 ## 1. Objetivo 
 Esse documento de glossário tem o objetivo de promover um vocabulário de entendimento único entre todos os componentes da equipe de desenvolvimento do projeto, bem como os stakeholders dele.
 Serão listados aqui: **Termos**, **Siglas** e **Abreviações**.

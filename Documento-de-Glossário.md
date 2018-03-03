@@ -5,11 +5,11 @@ Este documento tem o propósito de agrupar os termos empregados no desenvolvimen
 * [Artefato de Documento de Glossário OpenUP](http://www.hectordufau.com.br/openup/openup/workproducts/glossary_5D300778.html?nodeId=e2a368d8)
 
 ## 3. Termos
-### A
+### M
 |Termo | Signficado |
-|:-:|:-:|
-|**Exemplo**|Definição|
-### B
+|:-:|:-|
+|**MVC**|Padrão de arquitetura de software onde M significa modelo sendo responsável pela parte de regras de negócio, V a visualização responsável pela parte de interfaces e C a parte de controle dos dados.|
+### 
 
 
 

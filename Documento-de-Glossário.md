@@ -9,7 +9,7 @@ Este documento tem o propósito de agrupar os termos empregados no desenvolvimen
 |Termo | Signficado |
 |:-:|:-|
 |**MVC**|Padrão de arquitetura de software onde M significa modelo sendo responsável pela parte de regras de negócio, V a visualização responsável pela parte de interfaces e C a parte de controle dos dados.|
-### 
+
 
 
 

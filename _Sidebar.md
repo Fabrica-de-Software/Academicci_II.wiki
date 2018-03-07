@@ -1,3 +1,4 @@
 ### Gerência de Configuração
 * [Documento de Glossário](https://github.com/Fabrica-de-Software/Academicci_II/wiki/Documento-de-Gloss%C3%A1rio) 
 * [Diretrizes Commit](https://github.com/Fabrica-de-Software/Academicci_II/wiki/Diretrizes-de-Commits)
+* [Documento de Plano do Sprint](https://github.com/Fabrica-de-Software/Academicci_II/wiki/Documento-de-Plano-do-Sprint)

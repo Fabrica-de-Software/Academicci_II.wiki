@@ -3,7 +3,7 @@
 |-|-|
 |Início do Sprint|20/02/2018|
 |Revisão e Refinamento de Arquitetura|27/02/2018|
-|Reunião de Revisão|09/03/2018|
+|Reunião de Revisão|13/03/2018|
 |Reunião de Retrospectiva|13/03/2018|
 |Encerramento da Sprint|13/03/2018|
 
@@ -19,7 +19,7 @@
 * Providenciar treinamentos para que todos estejam alinhados na linguagem a ser utilizada para desenvolvimento do projeto.
 
 ## 3.	Atribuições de Itens de Trabalho
-Verificar quadro de atividades no **Target Process**.
+Verificar Sprint Board no **[Trello](https://trello.com/b/wElb0kaH/sprint-board)**.
 
 ## 4.	Critérios de Avaliação
 [Uma breve descrição de como avaliar se os objetivos de alto nível foram cumpridos. Exemplos seguem.]

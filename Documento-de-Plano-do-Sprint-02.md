@@ -22,23 +22,22 @@
 Verificar Sprint Board no **[Trello](https://trello.com/b/wElb0kaH/sprint-board)**.
 
 ## 4.	Critérios de Avaliação
-* Foram aprovados 95% dos casos de teste do sistema.
-* Os cenários de Controle simples testados e demo para partes interessadas
-* Resposta favorável na retrospectiva de entrega do produto
+* Conclusão de no mínimo 80% das horas estimadas. 
+* Conclusão de no mínimo 80% das estórias de usuário estimadas. 
+* Treinamento da equipe satisfatório.
+* Segmentação da equipe para atingir os objetivos mais rapidamente.
 
 ## 5.	Avaliação
-* Avaliação de Contra Objetivos
-* Entrega de cenários chave
-* Lições aprendidas durante o processo de construção
-* Entregar documentações e demo técnica ao Cliente
-* Rastrear os problemas de usabilidade levantados pela equipe de testes
-
 ### 5.1	Avaliação contra Objetivos 
-Todos tinham conhecimento, sem exceções até o momento
+* Adequação do projeto Academicci com o outro projeto de monitorias desenvolvido em Prática de Fábrica de Software III. 
+    * Encontro realizado entre as duas equipes para equiparação do trabalho feito entre elas. Após, realizada reunião interna de ajuste das funcionalidades a serem desenvolvidas.
+* Refinar Arquitetura do Projeto.
+    * Frameworks de desenvolvimento definidos.
+* Adequar a Estrutura do Diretório de Arquivos. 
+    * Estruturação do diretório realizada.
+* Iniciar a implementação das funcionalidades de Autenticação e Mural. 
+    * Atividade não realizada, pois a necessidade de organização do projeto foi mais necessária atualmente.
 
 ### 5.2	Itens de trabalho: Planejados comparados aos completados 
-Todos os itens foram concluídos, porém mais trabalhos de atualização ainda deveram ser realizados.
-
-
-
-
+* Estória de Usuário **Refinar Documento de Arquitetura** não completada. 
+* Atividade para definição de nova ferramenta de gerência de projetos realizada, mas não planejada.

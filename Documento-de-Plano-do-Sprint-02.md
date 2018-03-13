@@ -22,16 +22,22 @@
 Verificar Sprint Board no **[Trello](https://trello.com/b/wElb0kaH/sprint-board)**.
 
 ## 4.	Critérios de Avaliação
-[Uma breve descrição de como avaliar se os objetivos de alto nível foram cumpridos. Exemplos seguem.]
+* Foram aprovados 95% dos casos de teste do sistema.
+* Os cenários de Controle simples testados e demo para partes interessadas
+* Resposta favorável na retrospectiva de entrega do produto
 
 ## 5.	Avaliação
-[Use esta seção para capturar e comunicar resultados e ações de avaliações, que normalmente são feitas no final de cada iteração. Se você não fizer isso, a equipe talvez não consiga melhorar a forma como eles desenvolvem software.]
+* Avaliação de Contra Objetivos
+* Entrega de cenários chave
+* Lições aprendidas durante o processo de construção
+* Entregar documentações e demo técnica ao Cliente
+* Rastrear os problemas de usabilidade levantados pela equipe de testes
 
 ### 5.1	Avaliação contra Objetivos 
-[Documenta se você abordou os objetivos conforme especificado no Plano de Iteração.]
+Todos tinham conhecimento, sem exceções até o momento
 
 ### 5.2	Itens de trabalho: Planejados comparados aos completados 
-[Resume se todos os itens de trabalho planejados para serem abordados na iteração foram abordados e quais itens de trabalho foram adiados ou adicionados.]
+Todos os itens foram concluídos, porém mais trabalhos de atualização ainda deveram ser realizados.
 
 
 

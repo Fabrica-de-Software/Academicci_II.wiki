@@ -1,4 +1,4 @@
-## 1.	Pontos-Chave dos Marcos
+# 1.	Pontos-Chave dos Marcos
 |Marco|Data|
 |-|-|
 |Início do Sprint|20/02/2018|

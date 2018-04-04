@@ -1,13 +1,13 @@
-# Titúlo 1
-## Titúlo 2
-### Titúlo 3
-#### Titúlo 4
+# Título 1
+## Título 2
+### Título 3
+#### Título 4
 
 **Negrito**
 
 ***Negrito e Itálico***
 
-Link 01 [texto](link)
+Link 01: [texto](link)
 
 **Qualquer dúvida [Clique Aqui](https://trello.com/c/nenpOU0X/70-sintaxe-markdown)**
 

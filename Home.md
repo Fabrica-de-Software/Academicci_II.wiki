@@ -24,5 +24,5 @@ Nesta seção estão localizados artefatos de fácil acesso. Os quais podem ser 
 | Sprint 04 | Desenvolvimento Sprint 04 | **23/04/18** | **14/05/18** | 15 dias úteis |
 | Sprint 04 | Revisão e Retrospectiva | **15/05/18** | **15/05/18** | 1 dia útil |
 |-|-|-|-|-|
-| Sprint 05 | Desenvolvimento Sprint 05 | **21/05/18** | **11/05/18** | 15 dias úteis |
-| Sprint 05 | Revisão e Retrospectiva | **12/05/18** | **12/05/18** | 1 dia útil |
+| Sprint 05 | Desenvolvimento Sprint 05 | **21/05/18** | **11/06/18** | 15 dias úteis |
+| Sprint 05 | Revisão e Retrospectiva | **12/06/18** | **12/06/18** | 1 dia útil |
